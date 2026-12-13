@@ -1,0 +1,6 @@
+{
+  "name": "PlantCare AI",
+  "description": "Multilingual AI Plant Voice Assistant, Plant Identification, Disease Screening, and Smart Botanical Care Platform in English and Telugu.",
+  "requestFramePermissions": ["microphone", "camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
